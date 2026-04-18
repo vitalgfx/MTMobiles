@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MT Mobile PARTS & TOOLS | Premium Hardware & Precision Solutions</title>
+    <meta name="description" content="Elevate your repair standards with MT Mobile. Discover artisan-crafted smartphone displays, precision tools, and premium back covers for the ultimate mobile hardware experience.">
+    
+    <!-- CSS Links -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- External CDNs -->
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+    <!-- 1. Navbar -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo text-gradient">MT MOBILE</a>
+            <ul class="nav-links">
+                <li><a href="#features">Craftsmanship</a></li>
+                <li><a href="#about">Our Story</a></li>
+                <li><a href="#products">Collection</a></li>
+                <li><a href="#faq">Support</a></li>
+            </ul>
+            <div class="nav-actions" style="display: flex; align-items: center; gap: 16px;">
+                <a href="#cta" class="btn btn-primary" style="padding: 10px 24px; font-size: 0.8rem;">Order Now</a>
+                <button id="menu-toggle" style="background: none; border: none; color: white; font-size: 2rem; display: none; cursor: pointer;">
+                    <iconify-icon icon="ph:list-bold"></iconify-icon>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- 2. Hero Section -->
+        <section class="hero">
+            <canvas id="hero-canvas" class="hero-canvas"></canvas>
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="text-gradient">The Art of <br>Precision Hardware.</h1>
+                    <p>Experience the craving for perfection. Artisan-crafted displays and tools designed for those who demand nothing but pure excellence.</p>
+                    <div class="hero-btns">
+                        <a href="#products" class="btn btn-primary">Taste Luxury</a>
+                        <a href="#about" class="btn" style="color: white; border: 1px solid var(--glass-border); margin-left: 16px;">Explore Flavors</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Marquee Text -->
+        <div class="marquee-container">
+            <div class="marquee-content">
+                <span class="marquee-item">LIMITED BATCH TOOLS</span>
+                <span class="marquee-item">PREMIUM OLED DISPLAYS</span>
+                <span class="marquee-item">ARTISAN CRAFTED COVERS</span>
+                <span class="marquee-item">PRECISION MACHINES</span>
+                <span class="marquee-item">LIMITED BATCH TOOLS</span>
+                <span class="marquee-item">PREMIUM OLED DISPLAYS</span>
+                <span class="marquee-item">ARTISAN CRAFTED COVERS</span>
+                <span class="marquee-item">PRECISION MACHINES</span>
+            </div>
+        </div>
+
+        <!-- 3. Features / Craftsmanship -->
+        <section id="features" class="container">
+            <div style="text-align: center; margin-bottom: var(--space-8);">
+                <h2 style="font-size: 3rem; margin-bottom: var(--space-2);">Pure Craftsmanship</h2>
+                <p style="color: var(--text-secondary);">Why our hardware feels different.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <iconify-icon icon="ph:sketch-logo-duotone"></iconify-icon>
+                    <h3>Artisan Quality</h3>
+                    <p>Every part is rigorously tested to meet our "Pure Gold" standard of excellence.</p>
+                </div>
+                <div class="feature-card">
+                    <iconify-icon icon="ph:lightning-duotone"></iconify-icon>
+                    <h3>Instant Performance</h3>
+                    <p>Experience seamless responsiveness with our premium Grade-A OLED displays.</p>
+                </div>
+                <div class="feature-card">
+                    <iconify-icon icon="ph:shield-check-duotone"></iconify-icon>
+                    <h3>Lifetime Trust</h3>
+                    <p>Backed by our premium guarantee. We stand behind every screw and circuit.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. About / Story -->
+        <section id="about" style="background: var(--bg-card); position: relative; overflow: hidden;">
+            <div class="container" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--space-8); align-items: center;">
+                <div class="about-text">
+                    <h2 style="font-size: clamp(2rem, 5vw, 2.5rem); margin-bottom: var(--space-4);">Our Passion for <span class="text-gradient">Hardware</span></h2>
+                    <p style="margin-bottom: var(--space-4); color: var(--text-secondary);">MT Mobile was born from a desire to bring the indulgence of high-end luxury to the world of mobile repair. We don't just sell parts; we provide the ingredients for a masterpiece.</p>
+                    <p style="color: var(--text-secondary);">Our journey began in a small workshop with a single goal: to make mobile hardware feel as premium as the devices they belong to. Every precision tool and OLED panel is selected for its "mouth-watering" performance.</p>
+                </div>
+                <div class="about-image" style="border-radius: var(--border-radius-lg); overflow: hidden; border: 1px solid var(--accent-gold); box-shadow: 0 20px 40px rgba(0,0,0,0.4);">
+                    <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=800" alt="About Image" style="width: 100%; height: 100%; object-fit: cover; display: block;" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Product Showcase -->
+        <section id="products" class="container">
+            <div style="text-align: center; margin-bottom: var(--space-8);">
+                <h2 style="font-size: 3rem;">Indulge Your Senses</h2>
+                <p style="color: var(--text-secondary);">Explore our limited collection of premium hardware.</p>
+            </div>
+            <div class="product-grid">
+                <div class="product-card">
+                    <img src="images/product_display.png" alt="OLED Display" class="product-image" loading="lazy">
+                    <div class="product-overlay">
+                        <h3 class="text-gradient">OLED Masterpiece</h3>
+                        <p>Vivid colors, creamy smooth touch responsiveness.</p>
+                        <a href="#" class="btn btn-primary" style="margin-top: 16px; padding: 8px 20px; font-size: 0.8rem;">Taste Luxury</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1556656793-062ff27d62f0?auto=format&fit=crop&q=80&w=800" alt="Back Covers" class="product-image" loading="lazy">
+                    <div class="product-overlay">
+                        <h3 class="text-gradient">Glass Elegance</h3>
+                        <p>Artisan glass back covers with premium matte finish.</p>
+                        <a href="#" class="btn btn-primary" style="margin-top: 16px; padding: 8px 20px; font-size: 0.8rem;">Taste Luxury</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1581092335397-9583ea92d232?auto=format&fit=crop&q=80&w=800" alt="Precision Tools" class="product-image" loading="lazy">
+                    <div class="product-overlay">
+                        <h3 class="text-gradient">Precision Kit</h3>
+                        <p>The craftsman's choice for delicate, high-end repairs.</p>
+                        <a href="#" class="btn btn-primary" style="margin-top: 16px; padding: 8px 20px; font-size: 0.8rem;">Taste Luxury</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Why Choose Us -->
+        <section style="background: #080808;">
+            <div class="container" style="text-align: center;">
+                <h2 style="font-size: 2.5rem; margin-bottom: var(--space-6);">Why Masters Choose <span class="text-gradient">MT</span></h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--space-4);">
+                    <div style="padding: 24px;">
+                        <iconify-icon icon="ph:crown-duotone" style="font-size: 3rem; color: var(--accent-gold);"></iconify-icon>
+                        <h4 style="margin-top: 16px;">Pure Heritage</h4>
+                        <p style="font-size: 0.9rem; color: var(--text-secondary);">Legacy of excellence.</p>
+                    </div>
+                    <div style="padding: 24px;">
+                        <iconify-icon icon="ph:rocket-launch-duotone" style="font-size: 3rem; color: var(--accent-gold);"></iconify-icon>
+                        <h4 style="margin-top: 16px;">Fast Indulgence</h4>
+                        <p style="font-size: 0.9rem; color: var(--text-secondary);">Next-day premium shipping.</p>
+                    </div>
+                    <div style="padding: 24px;">
+                        <iconify-icon icon="ph:heart-duotone" style="font-size: 3rem; color: var(--accent-gold);"></iconify-icon>
+                        <h4 style="margin-top: 16px;">Guaranteed Delight</h4>
+                        <p style="font-size: 0.9rem; color: var(--text-secondary);">100% satisfaction claim.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Social Proof / Stats -->
+        <section class="container" style="text-align: center;">
+            <div style="display: flex; justify-content: space-around; flex-wrap: wrap; gap: var(--space-6);">
+                <div>
+                    <h2 class="text-gradient" style="font-size: 3.5rem;">50K+</h2>
+                    <p style="text-transform: uppercase; letter-spacing: 2px;">Satisfied Artisans</p>
+                </div>
+                <div>
+                    <h2 class="text-gradient" style="font-size: 3.5rem;">15+</h2>
+                    <p style="text-transform: uppercase; letter-spacing: 2px;">Years of Purity</p>
+                </div>
+                <div>
+                    <h2 class="text-gradient" style="font-size: 3.5rem;">4.9/5</h2>
+                    <p style="text-transform: uppercase; letter-spacing: 2px;">Luxury Rating</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Testimonials -->
+        <section style="background: var(--bg-card);">
+            <div class="container">
+                <h2 style="text-align: center; margin-bottom: var(--space-8);">What Our Partners Say</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--space-4);">
+                    <div class="feature-card">
+                        <p style="font-style: italic; margin-bottom: 16px;">"The quality of their OLED displays is simply mouth-watering. My customers have never been happier."</p>
+                        <div style="display: flex; align-items: center; gap: 12px;">
+                            <div style="width: 40px; height: 40px; border-radius: 50%; background: var(--accent-gold);"></div>
+                            <div>
+                                <h4 style="margin: 0;">Sarah J.</h4>
+                                <p style="font-size: 0.7rem; color: var(--text-secondary);">Tech Boutique Owner</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <p style="font-style: italic; margin-bottom: 16px;">"The precision tools feel like artisan jewelry. They make complex repairs feel like a walk in the park."</p>
+                        <div style="display: flex; align-items: center; gap: 12px;">
+                            <div style="width: 40px; height: 40px; border-radius: 50%; background: var(--accent-gold);"></div>
+                            <div>
+                                <h4 style="margin: 0;">Michael R.</h4>
+                                <p style="font-size: 0.7rem; color: var(--text-secondary);">Master Technician</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. FAQ -->
+        <section id="faq" class="container">
+            <h2 style="text-align: center; margin-bottom: var(--space-8);">Curious Minds</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-header">
+                        <h3>Are your parts original?</h3>
+                        <iconify-icon icon="ph:plus" class="faq-icon"></iconify-icon>
+                    </div>
+                    <div class="faq-content">
+                        <p>We source only original and Grade-A premium replacements that match or exceed factory specifications for an indulgent experience.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-header">
+                        <h3>Do you offer worldwide delivery?</h3>
+                        <iconify-icon icon="ph:plus" class="faq-icon"></iconify-icon>
+                    </div>
+                    <div class="faq-content">
+                        <p>Yes, we ship our luxury hardware to over 50 countries with tracked, premium shipping services.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-header">
+                        <h3>What is your warranty policy?</h3>
+                        <iconify-icon icon="ph:plus" class="faq-icon"></iconify-icon>
+                    </div>
+                    <div class="faq-content">
+                        <p>Every product comes with a 12-month artisan guarantee against defects. Your trust is our priority.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. CTA Banner -->
+        <section id="cta" class="container">
+            <div class="cta-banner">
+                <h2 style="font-size: clamp(2rem, 5vw, 4rem); margin-bottom: var(--space-4);">Today Only: Experience <br>Luxury for Less.</h2>
+                <p style="margin-bottom: var(--space-6); font-size: 1.2rem;">Limited batch of precision tools available. Secure your artisan kit now.</p>
+                <a href="#" class="btn btn-primary" style="font-size: 1.2rem; padding: 20px 60px;">Explore Collection</a>
+            </div>
+        </section>
+
+        <!-- 11. Newsletter -->
+        <section style="background: var(--bg-card); padding: var(--space-8) 0;">
+            <div class="container" style="text-align: center; max-width: 600px;">
+                <h3>Join the Elite</h3>
+                <p style="color: var(--text-secondary); margin-bottom: var(--space-4);">Receive exclusive offers and early access to limited batch releases.</p>
+                <div style="display: flex; gap: 10px;">
+                    <input type="email" placeholder="Your premium email" style="flex: 1; padding: 15px 20px; border-radius: 50px; background: #111; border: 1px solid var(--glass-border); color: white;">
+                    <button class="btn btn-primary" style="padding: 0 30px;">Invite Me</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 12. Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3 class="text-gradient" style="margin-bottom: 16px;">MT MOBILE</h3>
+                    <p style="font-size: 0.9rem; color: var(--text-secondary);">Redefining hardware with passion and precision.</p>
+                </div>
+                <div>
+                    <h4>Navigation</h4>
+                    <ul style="list-style: none; margin-top: 16px;">
+                        <li><a href="#features" style="color: var(--text-secondary); text-decoration: none; font-size: 0.9rem;">Craftsmanship</a></li>
+                        <li><a href="#products" style="color: var(--text-secondary); text-decoration: none; font-size: 0.9rem;">Products</a></li>
+                        <li><a href="#faq" style="color: var(--text-secondary); text-decoration: none; font-size: 0.9rem;">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Connect</h4>
+                    <div style="display: flex; gap: 16px; margin-top: 16px;">
+                        <iconify-icon icon="ph:instagram-logo-duotone" style="font-size: 1.5rem;"></iconify-icon>
+                        <iconify-icon icon="ph:twitter-logo-duotone" style="font-size: 1.5rem;"></iconify-icon>
+                        <iconify-icon icon="ph:facebook-logo-duotone" style="font-size: 1.5rem;"></iconify-icon>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 MT Mobile PARTS & TOOLS. Pure Excellence Guaranteed.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS Links -->
+    <script src="js/main.js"></script>
+</body>
+</html>
